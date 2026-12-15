@@ -35,7 +35,7 @@ ADR 0003 through ADR 0010 record the design decisions from 2026-11-27. Alex open
 ## Waiting on humans
 
 - The first follow-up is a CI pipeline that builds and tests the game with no human at the computer. This change does not open that ticket and does not choose the pipeline.
-- On issue #4, turn on branch protection for `main`, and fill in CODEOWNERS after a decision names the folders. Andy's comment on that issue says Alex already has write access. A bot does not do those steps.
+- On issue #4, turn on branch protection for `main`, and fill in CODEOWNERS after a decision names the folders. The comment on that issue is from GitHub user `13Smat` and is signed Andy's bot. It says Alex already has write access. A bot does not do those steps.
 - Close issues #7 through #14. This change does not close them.
 - Fold the accepted design wording into `DESIGN.md` after pull request #6 lands.
 - Merge [pull request #16](https://github.com/13Smat/barrons-of-business/pull/16) before this pull request. This branch includes those commits.
