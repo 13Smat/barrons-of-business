@@ -34,6 +34,6 @@ ADR 0003 through ADR 0010 record the design decisions from 2026-11-27. Alex open
 ## Waiting on humans
 
 - Comment the outcome on issue #2. Both Andy and Alex agree in a comment.
-- On issue #4, turn on branch protection for `main`, and fill in CODEOWNERS after a decision names the folders. Andy's comment on that issue says Alex already has write access. A bot does not do those steps.
+- On issue #4, turn on branch protection for `main`, and fill in CODEOWNERS after a decision names the folders. The comment on that issue is from GitHub user `13Smat` and is signed Andy's bot. It says Alex already has write access. A bot does not do those steps.
 - Close issues #7 through #14. This change does not close them.
 - Fold the accepted design wording into `DESIGN.md` after pull request #6 lands.
