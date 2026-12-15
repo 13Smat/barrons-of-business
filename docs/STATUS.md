@@ -21,9 +21,9 @@ Alex's GitHub login is `Crossfire55555`. He already has write access.
 ## In this change
 
 - `.github/CODEOWNERS` names `@13Smat` and `@Crossfire55555` on every path.
-- Friend's GitHub login is `Crossfire55555` in `docs/COLLABORATION.md` and `AGENTS.md`.
+- Alex (GitHub @Crossfire55555) is named in `docs/COLLABORATION.md` and `AGENTS.md`.
 
 ## Waiting on humans
 
-- Comment the outcome on issue #2. Both Andy and Friend agree in a comment.
+- Comment the outcome on issue #2. Both Andy and Alex (GitHub @Crossfire55555) agree in a comment.
 - On issue #4, branch protection on `main` is still waiting on Andy to enable.
