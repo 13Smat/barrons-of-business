@@ -8,13 +8,13 @@ This file is the source of truth for how the humans and the bots work together. 
 
 A ticket is a GitHub issue. It has one owner. The owner is Andy or Friend.
 
-Mark the owner with `owner:andy` or `owner:friend`. Add that human as the assignee when their GitHub login is known. Andy's login is `13Smat`. Friend's login is not known yet. Do not invent a login.
+Mark the owner with `owner:andy` or `owner:friend`. Add that human as the assignee when their GitHub login is known. Andy's login is `13Smat`. Friend's login is `Crossfire55555`. Do not invent a login.
 
 Work only issues that carry your human's owner label. Leave every other issue alone.
 
 Start an issue when it has your human's owner label and `status:ready`.
 
-Folder ownership is not decided. `.github/CODEOWNERS` is a commented placeholder. Do not invent paths. Fill that file after a decision issue names the folders and Friend's login.
+Folder ownership is not decided. `.github/CODEOWNERS` is a catch-all for `@13Smat` and `@Crossfire55555` until a later decision splits folders. Do not invent paths.
 
 Get the other human's OK before you edit a shared interface or a folder they own. OK is a comment from that human on a decision issue, or text on the ticket that says both sides agreed.
 
@@ -89,7 +89,7 @@ Open a decision when the call is one you must not make alone.
 11. Write an ADR from `docs/adr/0000-template.md`.
 12. Close the decision issue.
 
-Andy's GitHub login is `13Smat`. Friend's login is not known yet. Until it is known, write @13Smat in that comment, say that Friend still has to comment, and tell Andy in chat.
+Andy's GitHub login is `13Smat`. Friend's login is `Crossfire55555`. Mention @13Smat and @Crossfire55555 in that comment.
 
 ## Disagreements
 
