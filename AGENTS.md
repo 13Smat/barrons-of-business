@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Barons of Home Improvement is a multiplayer RTS: PvP and PvE retail war in the home improvement business. Andy Silver (GitHub `13Smat`) co-builds it with a friend. Each of them has their own bot, and both bots work in this repo. Read this file before planning or editing.
+Barons of Home Improvement is a multiplayer RTS: PvP and PvE retail war in the home improvement business. Andy Silver (GitHub `13Smat`) co-builds it with Alex (GitHub `Crossfire55555`). Each of them has their own bot, and both bots work in this repo. Read this file before planning or editing.
 
 The product is not specified in code yet. Current state is `docs/STATUS.md`. Accepted outcomes also get a record in `docs/adr/`. How the two humans and two bots work is `docs/COLLABORATION.md`. That file is the source of truth.
 
