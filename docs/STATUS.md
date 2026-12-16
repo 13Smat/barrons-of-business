@@ -40,4 +40,3 @@ Alex's GitHub login is `Crossfire55555`. He already has write access.
 - On issue #4, branch protection on `main` is still waiting on Andy to enable.
 - Close issues #7 through #14. This change does not close them.
 - Fold the accepted design wording into `DESIGN.md` after pull request #6 lands.
-- Merge [pull request #16](https://github.com/13Smat/barrons-of-business/pull/16) before this pull request. This branch includes those commits.

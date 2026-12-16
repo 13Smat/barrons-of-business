@@ -20,7 +20,8 @@ Andy's standing rules, adapted from `13Smat/Groundwork`:
 - Keep going until CI is green. Mark the PR ready for review only after CI is green.
 - Small commits with meaningful messages.
 - Never force-push `main`. Never force-push a branch someone else might use.
-- Bots never merge and never push to `main`. Only a human merges.
+- Never push to `main`.
+- As of 2026-12-15, Andy and Alex agreed to remove required reviews. `main` requires the `markdown` and `secrets` CI checks, and the branch must be up to date with `main`. A pull request merges once CI is green. A bot may merge a pull request when a human says to. A bot does not merge on its own.
 - Never remove a CI job, a required check, or branch protection unless a human has agreed. That includes skipping a job to land a patch.
 - No review-only passes. Reading the diff is not finishing the ticket. Run the checks this repo actually has: markdown lint and the gitleaks secret scan (see Commands). When a decided stack adds typecheck, lint, test, or build, run those too. Do not report a green check the workflow does not run.
 - Every bug fix gets a regression test or a lint rule in the same change.

@@ -2,7 +2,7 @@
 
 Rts game where the FTC Announces that "all is fair in love, war, and now TRADE!" Gloves off when it comes to retail. Most of all in the retail space where the companies are sabotaging each other in a fight to the bottom of morals. PVP or PVE against other retailers. Secure factories and resources to further expand your verticals and horizontal monopolies. Crush the competition at all costs by hiring scammers, sabotage production supply lines, and shut down combatant stores in various violent and non violent ways. Welcome to Baron's of Business
 
-Andy Silver (GitHub [13Smat](https://github.com/13Smat)) co-builds this with a friend. Each person has their own bot. Both bots use this repo. Humans merge. Bots do not.
+Andy Silver (GitHub [13Smat](https://github.com/13Smat)) co-builds this with a friend. Each person has their own bot. Both bots use this repo. A pull request merges once CI is green. A bot may merge when a human says to.
 
 ## How to start
 
