@@ -32,4 +32,4 @@
 
 - name: "status:review"
   color: "bfdadc"
-  description: "PR open, awaiting human review/merge"
+  description: "PR open, CI green, awaiting merge"

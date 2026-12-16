@@ -1,6 +1,6 @@
 # Collaboration
 
-Andy Silver (GitHub login `13Smat`) builds Barons of Business with a friend. Each human has one bot. Both bots work in this repo. Humans merge. Bots do not.
+Andy Silver (GitHub login `13Smat`) builds Barons of Business with a friend. Each human has one bot. Both bots work in this repo. As of 2026-12-15, Andy and Alex agreed to remove required reviews. A pull request merges once CI is green. A bot may merge when a human says to.
 
 This file is the source of truth for how the humans and the bots work together. `AGENTS.md` is the agent entry point and points here.
 
@@ -36,7 +36,7 @@ Move a ticket like this.
 | No status label | `status:ready` | The owning human |
 | `status:ready` | `status:in-progress` | That human's bot, when it starts |
 | `status:in-progress` | `status:review` | That bot, when CI is green and the pull request is ready for review |
-| `status:review` | Closed | A human, after merge |
+| `status:review` | Closed | A human or a bot, after merge |
 | Any status | Add `needs-decision` | The bot, when a blocking decision is waiting |
 | Any status | Remove the status label | A human |
 
@@ -63,7 +63,7 @@ Do not decide these on your own.
 - A new dependency, or the engine
 - Art and asset licensing
 - Deleting or renaming something shared
-- A merge
+- A merge on its own. A bot may merge a pull request when a human says to and CI is green.
 - Anything that costs money
 
 Use the decision flow for each one.
