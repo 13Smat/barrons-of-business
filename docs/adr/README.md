@@ -4,7 +4,7 @@ One ADR per accepted decision. Include the alternatives and why they lost. Open 
 
 Issues #7 through #14 are recorded in ADR 0003 through ADR 0010. A human closes those issues. This index does not close them.
 
-The engine and stack are open. No ADR in this list chooses them. The next free number is 0011.
+ADR 0011 records Unreal Engine 5. Accepted (2026-12-14). Andy and Alex agreed to try Unreal Engine 5, and Alex confirmed it on [issue #2](https://github.com/13Smat/barrons-of-business/issues/2). The acceptance depends on an unresolved CI pipeline that builds and tests the game with no human at the computer. The next free number is 0012.
 
 | ADR | Title |
 | --- | --- |
@@ -19,3 +19,4 @@ The engine and stack are open. No ADR in this list chooses them. The next free n
 | [0008](0008-radial-menus-after-v1.md) | Radial menus wait until after v1 |
 | [0009](0009-first-person-after-v1.md) | First-person takeover waits until after v1 |
 | [0010](0010-balance-simulation-after-v1.md) | Balance-simulation bot waits until after v1 |
+| [0011](0011-unreal-engine-5.md) | Use Unreal Engine 5 |
